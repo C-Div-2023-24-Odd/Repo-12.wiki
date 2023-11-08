@@ -30,7 +30,7 @@
 
 # Flow chart
 ![00000](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/170fdaf0-8c1b-47ef-9ace-acdafefb47ef)
-## WHEEL FLOW CHART
+# WHEEL FLOW CHART
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/53991b27-f377-465d-a769-2229e9f0b428)
 
 # Circuit Diagram 
