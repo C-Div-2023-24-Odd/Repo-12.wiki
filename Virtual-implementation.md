@@ -1,7 +1,7 @@
 # Virtual implementation
 ## 1.Body
 ## 2.Water Dispenser
-### 2d-model
+### 2D-Model
 ![-0-0-0-0](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/8d3c6e36-ba71-4fc1-a963-cd88c276afc0)
 # *  WHEEL
 ## DC MOTOR
@@ -15,7 +15,7 @@
 
 
 
-# 3d-model
+# 3D-Model
 ## DC MOTOR
 ![DC MOTOR ](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/c71298ee-b560-4539-9a22-4646821685b4)
 ## CLIP
@@ -43,7 +43,7 @@
 
 # BILL OF THE MATERIAL OF WHEEL
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/63427071-6f48-4acc-abef-c6893e7d7977)
-# BATTERY SIZEING
+# BATTERY SIZEING OF WHEEL
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/cb7cb153-eaa3-4390-af42-0d5dec8bb601)
 
 
