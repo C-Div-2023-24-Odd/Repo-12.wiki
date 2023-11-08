@@ -3,11 +3,47 @@
 ## 2.Water Dispenser
 ### 2d-model
 ![-0-0-0-0](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/8d3c6e36-ba71-4fc1-a963-cd88c276afc0)
-### 3d-model
-https://www.tinkercad.com/things/hl4xFRIt716-dispenser
-### Flow chart
+# *  WHEEL
+## DC MOTOR
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/4be9d06d-2205-403f-974d-db0d4afbb726)
+## CLIP
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/e8c21085-6128-455e-9732-2a8a7967718e)
+## WHEEL
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/a7165cf9-3744-4bcf-89d5-3756a3975a3b)
+## ASSEMBLY
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/aad69813-6094-4afb-8c4d-fff03c6a077d)
+
+
+
+# 3d-model
+## DC MOTOR
+![DC MOTOR ](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/c71298ee-b560-4539-9a22-4646821685b4)
+## CLIP
+![clip_page-0001](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/ffd49583-dd1e-4b12-af98-de08ccedc106)
+## WHEEL
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/65ae5199-4172-44a1-9b40-56a367cd3467)
+## ASSEMBLY
+![assembly 2_page-0001](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/cbcd79f5-4294-48ac-8317-adba86c92357)
+
+
+
+
+# Flow chart
 ![00000](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/170fdaf0-8c1b-47ef-9ace-acdafefb47ef)
-### Circuit Diagram 
+## WHEEL FLOW CHART
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/53991b27-f377-465d-a769-2229e9f0b428)
+
+# Circuit Diagram 
 ![Screenshot 2023-10-30 230239](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/bd19a128-efa0-4d95-ade7-c8ed87719a02)
+# WHEEL CIRCUIT DIAGRAM
+![circuit daigram cargo robot](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/b98b5823-2890-445e-9b87-234772392008)
+
 ### Bill of Materials
 [Bill of materials for water dispensor.xlsx](https://github.com/C-Div-2023-24-Odd/Repo-12/files/13297679/Bill.of.materials.for.water.dispensor.xlsx)
+
+# BILL OF THE MATERIAL OF WHEEL
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/63427071-6f48-4acc-abef-c6893e7d7977)
+# BATTERY SIZEING
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/cb7cb153-eaa3-4390-af42-0d5dec8bb601)
+
+
