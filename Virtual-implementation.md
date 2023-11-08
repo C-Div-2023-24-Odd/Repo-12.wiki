@@ -36,7 +36,8 @@
 # Circuit Diagram 
 ![Screenshot 2023-10-30 230239](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/bd19a128-efa0-4d95-ade7-c8ed87719a02)
 # WHEEL CIRCUIT DIAGRAM
-![circuit daigram cargo robot](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/b98b5823-2890-445e-9b87-234772392008)
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/4db4be98-a266-4fa2-b254-6c1336a2b741)
+
 
 ### Bill of Materials
 [Bill of materials for water dispensor.xlsx](https://github.com/C-Div-2023-24-Odd/Repo-12/files/13297679/Bill.of.materials.for.water.dispensor.xlsx)
