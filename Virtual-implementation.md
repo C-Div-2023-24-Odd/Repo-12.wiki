@@ -47,7 +47,7 @@
 # WHEEL CIRCUIT DIAGRAM
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/4db4be98-a266-4fa2-b254-6c1336a2b741)
 # LIFTER CIRCUIT DIAGRAM
-![popopopopo](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/146019423/62c7c5e7-4514-4ccc-93f0-55af498b3d81)
+![popopopopo](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/146019423/2ffae6cd-451e-47ee-8598-1c7b60878a85)
 
 
 ### Bill of Materials
