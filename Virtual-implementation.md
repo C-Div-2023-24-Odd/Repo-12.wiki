@@ -36,6 +36,9 @@
 ![00000](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/170fdaf0-8c1b-47ef-9ace-acdafefb47ef)
 # WHEEL FLOW CHART
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/53991b27-f377-465d-a769-2229e9f0b428)
+# LIFTER FLOW CHART
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/146019423/44b91c45-d3fc-4d26-9e02-68a8c3c1ac8c)
+
 
 # Circuit Diagram 
 ![Screenshot 2023-10-30 230239](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/bd19a128-efa0-4d95-ade7-c8ed87719a02)
