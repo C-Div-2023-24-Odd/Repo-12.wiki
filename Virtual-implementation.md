@@ -12,7 +12,9 @@
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/a7165cf9-3744-4bcf-89d5-3756a3975a3b)
 ## ASSEMBLY
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/aad69813-6094-4afb-8c4d-fff03c6a077d)
-
+# LIFTER 
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/122a25d1-b9aa-4e8d-94e9-263c0c483bfb)
+![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/357da2a6-863c-40f0-bca2-d55bb2bdf317)
 
 
 
