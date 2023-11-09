@@ -28,6 +28,8 @@
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/65ae5199-4172-44a1-9b40-56a367cd3467)
 ## ASSEMBLY
 ![assembly 2_page-0001](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/cbcd79f5-4294-48ac-8317-adba86c92357)
+## SERVO MOTOR
+![Screenshot 2023-11-09 151142](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/146019423/8dff6d75-250d-4645-997e-556087faa8d4)
 
 
 
@@ -44,6 +46,8 @@
 ![Screenshot 2023-10-30 230239](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/bd19a128-efa0-4d95-ade7-c8ed87719a02)
 # WHEEL CIRCUIT DIAGRAM
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/4db4be98-a266-4fa2-b254-6c1336a2b741)
+# LIFTER CIRCUIT DIAGRAM
+![popopopopo](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/146019423/62c7c5e7-4514-4ccc-93f0-55af498b3d81)
 
 
 ### Bill of Materials
@@ -51,6 +55,9 @@
 
 # BILL OF THE MATERIAL OF WHEEL
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/63427071-6f48-4acc-abef-c6893e7d7977)
+# BILL OF LIFTING UNIT
+[Bill of materials of lifter.xlsx](https://github.com/C-Div-2023-24-Odd/Repo-12/files/13306903/Bill.of.materials.of.lifter.xlsx)
+
 # BATTERY SIZEING OF WHEEL
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/cb7cb153-eaa3-4390-af42-0d5dec8bb601)
 
