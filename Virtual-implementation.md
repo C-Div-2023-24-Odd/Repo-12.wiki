@@ -3,6 +3,8 @@
 ## 2.Water Dispenser
 ### 2D-Model
 ![-0-0-0-0](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/8d3c6e36-ba71-4fc1-a963-cd88c276afc0)
+## Cointainer
+![Screenshot 2023-11-10 194237](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/146095288/6fce842e-c0f3-4ba2-9400-8784b06cf39d)
 # *  WHEEL
 ## DC MOTOR
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/4be9d06d-2205-403f-974d-db0d4afbb726)
