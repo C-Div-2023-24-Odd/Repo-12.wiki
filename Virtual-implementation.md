@@ -36,6 +36,9 @@
 ![assembly 2_page-0001](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/cbcd79f5-4294-48ac-8317-adba86c92357)
 ## SERVO MOTOR
 ![Screenshot 2023-11-09 151142](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/146019423/8dff6d75-250d-4645-997e-556087faa8d4)
+##  Lifter
+![bucket](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/aadfa83b-4067-4e8c-918f-218148b6613c)
+
 
 
 
