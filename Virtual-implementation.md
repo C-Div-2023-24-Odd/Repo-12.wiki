@@ -17,7 +17,8 @@
 # LIFTER 
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/122a25d1-b9aa-4e8d-94e9-263c0c483bfb)
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/357da2a6-863c-40f0-bca2-d55bb2bdf317)
-
+# WATER PUMP
+![0-0-0-0](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/23385870-cecf-4f81-b73e-398ac0dd7a4f)
 
 
 
@@ -43,12 +44,15 @@
 
 
 
-# Flow chart
+# Water dispensor Flow chart
 ![00000](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/170fdaf0-8c1b-47ef-9ace-acdafefb47ef)
 # WHEEL FLOW CHART
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/53991b27-f377-465d-a769-2229e9f0b428)
 # LIFTER FLOW CHART
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/146019423/44b91c45-d3fc-4d26-9e02-68a8c3c1ac8c)
+# WATER PUMP Flow chart
+![Flow-chart-of-automatic-water-pump](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/9b275325-1a04-43ca-ab72-ac9216c00f55)
+
 
 
 # Circuit Diagram 
@@ -57,15 +61,22 @@
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/4db4be98-a266-4fa2-b254-6c1336a2b741)
 # LIFTER CIRCUIT DIAGRAM
 ![popopopopo](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/146019423/2ffae6cd-451e-47ee-8598-1c7b60878a85)
+# WATER PUMP
+![Screenshot 2023-11-06 211329](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/96588458-113d-46de-91d6-c8accb26a2ee)
 
 
-### Bill of Materials
+
+### Bill of Materials of water dispensor
+
 [Bill of materials for water dispensor.xlsx](https://github.com/C-Div-2023-24-Odd/Repo-12/files/13297679/Bill.of.materials.for.water.dispensor.xlsx)
 
 # BILL OF THE MATERIAL OF WHEEL
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/63427071-6f48-4acc-abef-c6893e7d7977)
 # BILL OF LIFTING UNIT
 [Bill of materials of lifter.xlsx](https://github.com/C-Div-2023-24-Odd/Repo-12/files/13306903/Bill.of.materials.of.lifter.xlsx)
+# BILL OF MATERIAL OF WATER PUMP
+[Bill of materials for water pump.xlsx](https://github.com/C-Div-2023-24-Odd/Repo-12/files/13501062/Bill.of.materials.for.water.pump.xlsx)
+
 
 # BATTERY SIZEING OF WHEEL
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/cb7cb153-eaa3-4390-af42-0d5dec8bb601)
