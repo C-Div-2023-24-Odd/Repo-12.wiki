@@ -76,7 +76,8 @@
 [Bill of materials of lifter.xlsx](https://github.com/C-Div-2023-24-Odd/Repo-12/files/13306903/Bill.of.materials.of.lifter.xlsx)
 # BILL OF MATERIAL OF WATER PUMP
 [Bill of materials for water pump.xlsx](https://github.com/C-Div-2023-24-Odd/Repo-12/files/13501062/Bill.of.materials.for.water.pump.xlsx)
-
+# complete project 3D model.
+![WhatsApp Image 2023-11-30 at 20 32 26_22c4f9f4](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145828418/3142dd48-bdec-4ec1-a737-0ba94c53a0bd)
 
 # BATTERY SIZEING OF WHEEL
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/cb7cb153-eaa3-4390-af42-0d5dec8bb601)
