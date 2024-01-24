@@ -5,3 +5,4 @@
 |3.|Servo motor|-| gearbox, potentiometer, DC motor|Controlled rotation|https://youtu.be/QbgTl6VSA9Y?feature=shared|
 |4.|Mini water pump|-|DC motor|to pump water from water container|https://youtu.be/Clbv6WZkvb0?feature=shared|
 |5.|DC motor|-|DC motor|To rotate in direction of current supplied|https://youtu.be/GQatiB-JHdI?feature=shared|
+|6.|relay|-|-|controlling DC motor|https://youtu.be/MXicGxcaRi8?feature=shared|
